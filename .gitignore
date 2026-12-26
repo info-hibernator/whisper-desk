@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+whisper-desk.deb
+whisper-desk-linux.run
+whisper-desk-local.zip
